@@ -32,7 +32,8 @@
     "test:subject": "node test-subject-competency.mjs",
     "test:board": "node test-board-reduction.mjs",
     "test:pyq": "node test-pyq.mjs",
-    "warm:mentor-audio": "node src/scripts/warm-mentor-audio.js"
+    "warm:mentor-audio": "node src/scripts/warm-mentor-audio.js",
+    "seed:demo": "node src/scripts/seed-demo-users.js"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.5.1",
